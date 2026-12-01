@@ -138,7 +138,17 @@ static void func_800A0A08(void) {
   save_to_sram(g_sram_ptr);
 }
 
-u32 D_800D3FB0[18] = { 3, 4, 0x48, 0, 0x56, 0x57, 0, 0, 0, 0, 0, 0, 0, 0, 0x23, 0, 0, 0 };
+u32 D_800D3FB0[18] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_MENU_SHADOW, 0,
+  IMG_MENU, IMG_MENU_PAL,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  IMG_A_ACCEPT, 0,
+  0, 0
+};
 UnkStruct_77 D_800D3FF8[9] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -213,6 +223,7 @@ UnkStruct_77 D_800D3FF8[9] = {
     0x7F000000,
   },
 };
+
 GUI_Textbox D_800D41F0 = {
   0x40,
   8,
@@ -231,30 +242,18 @@ GUI_Textbox D_800D41F0 = {
   0,
 };
 u32 D_800D4254[24] = {
-  3,
-  4,
-  0x66,
-  0,
-  0x64,
-  0x65,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0x40,
-  0,
-  0,
-  0,
-  0x19,
-  0,
-  0,
-  0,
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_DATA_SHADOW, 0,
+  IMG_DATA, IMG_DATA_PAL,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  IMG_SELECTION_BOX, 0,
+  0, 0,
+  IMG_A_ACCEPT_B_BACK, 0,
+  0, 0,
 };
 UnkStruct_77 D_800D42B4[12] = {
   {
@@ -354,9 +353,13 @@ UnkStruct_77 D_800D42B4[12] = {
     0x7F000000,
   },
 };
-static u32 D_800D4554[4] = { 0x6D, 0, 0x6E, 0 };
+
+static u32 D_800D4554[4] = {
+  IMG_AUDIO_SLIDER_WOOD_PANEL, 0,
+  IMG_AUDIO_SLIDER_FEATHER, 0
+};
 GUI_Slider D_800D4564 = {
-  0xE,
+  14,
   { { NULL }, NULL, 0xB8, 0x58, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
   {
     { { NULL }, NULL, 0xC1, 0x5D, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -386,11 +389,14 @@ GUI_Slider D_800D4564 = {
     { { NULL }, NULL, 0, 0, 0, 0, 0, 0, 0 },
   },
   D_800D4554,
-  0xC,
+  12,
 };
-static u32 D_800D4918[4] = { 0x6D, 0, 0x6E, 0 };
+static u32 D_800D4918[4] = {
+  IMG_AUDIO_SLIDER_WOOD_PANEL, 0,
+  IMG_AUDIO_SLIDER_FEATHER, 0
+};
 GUI_Slider D_800D4928 = {
-  0xE,
+  14,
   { { NULL }, NULL, 0xB8, 0x76, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
   {
     { { NULL }, NULL, 0xC1, 0x7B, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -420,7 +426,7 @@ GUI_Slider D_800D4928 = {
     { { NULL }, NULL, 0, 0, 0, 0, 0, 0, 0 },
   },
   D_800D4918,
-  0xC,
+  12,
 };
 GUI_Textbox D_800D4CDC = {
   0x40,
@@ -439,14 +445,28 @@ GUI_Textbox D_800D4CDC = {
   0,
   0,
 };
-static u32 D_800D4D40[6] = { 0, 0, 0, 0, 0, 0 };
+static u32 D_800D4D40[6] = {
+  0, 0,
+  0, 0,
+  0, 0
+};
 static UnkStruct_80 D_800D4D58[3] = {
   { { "AUTO" }, NULL, 0xBF, 0xAF, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
   { { "CHOOSE" }, NULL, 0xBF, 0xAF, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
   { { "RANDOM" }, NULL, 0xBF, 0xAF, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
 };
 GUI_Toggle D_800D4DC4 = { 3, D_800D4D58, D_800D4D40, 0 };
-u32 D_800D4DD4[18] = { 3, 4, 0x63, 0, 0x61, 0x62, 0, 0, 0, 0, 0, 0, 0x40, 0, 0x19, 0, 0, 0 };
+u32 D_800D4DD4[18] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_AUDIO_SHADOW, 0,
+  IMG_AUDIO, IMG_AUDIO_PAL,
+  0, 0,
+  0, 0,
+  0, 0,
+  IMG_SELECTION_BOX, 0,
+  IMG_A_ACCEPT_B_BACK, 0,
+  0, 0
+};
 UnkStruct_77 D_800D4E1C[9] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -1006,26 +1026,22 @@ GUI_Textbox D_800D5014 = {
   0,
 };
 static u32 D_800D5078[18] = {
-  3,
-  4,
-  0x69,
-  0,
-  0x67,
-  0x68,
-  0x1C,
-  0x1D,
-  0x1E,
-  0x1F,
-  0,
-  0,
-  0x40,
-  0,
-  0x19,
-  0,
-  0,
-  0,
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_SCORES_SHADOW, 0,
+  IMG_SCORES, IMG_SCORES_PAL,
+  IMG_ARROW_LEFT, IMG_ARROW_LEFT_PAL,
+  IMG_ARROW_RIGHT, IMG_ARROW_RIGHT_PAL,
+  0, 0,
+  IMG_SELECTION_BOX, 0,
+  IMG_A_ACCEPT_B_BACK, 0,
+  0, 0,
 };
-static u32 D_800D50C0[8] = { 0, 0, 0, 0, 0, 0, 0, 0 };
+static u32 D_800D50C0[8] = {
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0
+};
 static UnkStruct_80 D_800D50E0[4] = {
   { { "GENERAL" }, NULL, 0x90, 0x42, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
   { { "MARATHON" }, NULL, 0x84, 0x42, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -1107,7 +1123,19 @@ UnkStruct_77 D_800D5180[9] = {
     0x7F000000,
   },
 };
-u32 D_800D5378[20] = { 3, 4, 0x60, 0, 0x5E, 0x5F, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0x19, 0, 0, 0 };
+
+u32 D_800D5378[20] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_OPTIONS_SHADOW, 0,
+  IMG_OPTIONS, IMG_OPTIONS_PAL,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  IMG_A_ACCEPT_B_BACK, 0,
+  0, 0
+};
 UnkStruct_77 D_800D53C8[10] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -1190,7 +1218,12 @@ UnkStruct_77 D_800D53C8[10] = {
     0x7F000000,
   },
 };
-static u32 D_800D55F8[6] = { 0, 0, 0, 0, 0, 0 };
+
+static u32 D_800D55F8[6] = {
+  0, 0,
+  0, 0,
+  0, 0
+};
 static UnkStruct_80 D_800D5610[3] = {
   { { "MARATHON" }, NULL, 0xE8, 0xA6, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
   { { "SPRINT" }, NULL, 0x110, 0xA6, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -1205,7 +1238,14 @@ static UnkStruct_80 D_800D568C[6] = {
   { { "VERY HARD" }, NULL, 0xE9, 0x88, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
   { { "MASTER" }, NULL, 0x10A, 0x88, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
 };
-static u32 D_800D5764[12] = { 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0 };
+static u32 D_800D5764[12] = {
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0
+};
 GUI_Toggle D_800D5794 = { 6, D_800D568C, D_800D5764, 0 };
 GUI_Textbox D_800D57A4 = {
   0x40,
@@ -1224,7 +1264,17 @@ GUI_Textbox D_800D57A4 = {
   0,
   0,
 };
-u32 D_800D5808[18] = { 3, 4, 0x49, 0, 0x58, 0x59, 0, 0, 0, 0, 0, 0, 0, 0, 0x19, 0, 0, 0 };
+u32 D_800D5808[18] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_SINGLE_SHADOW, 0,
+  IMG_SINGLE, IMG_SINGLE_PAL,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  IMG_A_ACCEPT_B_BACK, 0,
+  0, 0
+};
 UnkStruct_77 D_800D5850[9] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -1299,6 +1349,7 @@ UnkStruct_77 D_800D5850[9] = {
     0x7F000000,
   },
 };
+
 static UnkStruct_80 D_800D5A48[3] = {
   { { "MARATHON" }, NULL, 0xE4, 0xA0, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
   { { "SPRINT" }, NULL, 0x10C, 0xA0, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -1373,7 +1424,11 @@ GUI_Textbox D_800D5BF0 = {
   0,
   0,
 };
-static u32 D_800D5C54[6] = { 0, 0, 0, 0, 0, 0 };
+static u32 D_800D5C54[6] = {
+  0, 0,
+  0, 0,
+  0, 0
+};
 static UnkStruct_80 D_800D5C6C[3] = {
   { { "NONE" }, NULL, 0x118, 0xB7, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
   { { "HOT POTATO" }, NULL, 0xD0, 0xB7, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
@@ -1381,30 +1436,18 @@ static UnkStruct_80 D_800D5C6C[3] = {
 };
 GUI_Toggle D_800D5CD8 = { 3, D_800D5C6C, D_800D5C54, 0 };
 u32 D_800D5CE8[24] = {
-  3,
-  4,
-  0x6B,
-  0,
-  0x5A,
-  0x5B,
-  0x40,
-  0,
-  0x40,
-  0,
-  0x40,
-  0,
-  0x40,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
-  0,
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_MULTI_SHADOW, 0,
+  IMG_MULTI, IMG_MULTI_PAL,
+  IMG_SELECTION_BOX, 0,
+  IMG_SELECTION_BOX, 0,
+  IMG_SELECTION_BOX, 0,
+  IMG_SELECTION_BOX, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
+  0, 0,
 };
 UnkStruct_77 D_800D5D48[12] = {
   {
@@ -1416,7 +1459,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0x3C, 0x2E, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 60, 46, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_NULL | GUI_PIC,
     NULL,
     NULL,
@@ -1424,7 +1467,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0x3C, 0x1E, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 60, 30, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_NULL | GUI_PIC,
     NULL,
     NULL,
@@ -1432,7 +1475,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0x26, 0x7A, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
+    { { NULL }, NULL, 38, 122, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
     GUI_TEXTBOX,
     NULL,
     NULL,
@@ -1440,7 +1483,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0xD1, 0x2F, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
+    { { NULL }, NULL, 209, 47, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
     GUI_TEXTBOX,
     NULL,
     NULL,
@@ -1448,7 +1491,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0xD1, 0x64, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
+    { { NULL }, NULL, 209, 100, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
     GUI_TEXTBOX,
     NULL,
     NULL,
@@ -1456,7 +1499,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0xD1, 0x9B, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
+    { { NULL }, NULL, 209, 155, 0xFF, 0xFF, 0xFF, 0xA0, 0 },
     GUI_TEXTBOX,
     NULL,
     NULL,
@@ -1464,7 +1507,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { "GAME:" }, NULL, 0x3C, 0xA0, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
+    { { "GAME:" }, NULL, 60, 160, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
     GUI_TOGGLE | GUI_FUNC | GUI_TITLE,
     (void (*)(void *, ...)) func_800A286C,
     NULL,
@@ -1472,7 +1515,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { "GARBAGE:" }, NULL, 0x3C, 0xB7, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
+    { { "GARBAGE:" }, NULL, 60, 183, 0xFF, 0xFF, 0xFF, 0xA0, 1 },
     GUI_TOGGLE | GUI_FUNC | GUI_TITLE,
     (void (*)(void *, ...)) func_800A2A94,
     NULL,
@@ -1480,7 +1523,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { "START" }, NULL, 0x64, 0xDB, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { "START" }, NULL, 100, 219, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_FUNC | GUI_TITLE,
     (void (*)(void *, ...)) start_multi_player_game,
     NULL,
@@ -1488,7 +1531,7 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0xC8, 0xFC, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 200, 252, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_NULL,
     NULL,
     NULL,
@@ -1504,7 +1547,14 @@ UnkStruct_77 D_800D5D48[12] = {
     0x7F000000,
   },
 };
-u32 D_800D5FE8[10] = { 3, 4, 0x6C, 0, 0x5C, 0x5D, 0x23, 0, 0, 0 };
+
+u32 D_800D5FE8[10] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  IMG_TALLY_SHADOW, 0,
+  IMG_TALLY, IMG_TALLY_PAL,
+  IMG_A_ACCEPT, 0,
+  0, 0
+};
 UnkStruct_77 D_800D6010[5] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -1515,7 +1565,7 @@ UnkStruct_77 D_800D6010[5] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0, 0x28, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 0, 40, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_NULL | GUI_PIC,
     NULL,
     NULL,
@@ -1523,7 +1573,7 @@ UnkStruct_77 D_800D6010[5] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0x32, 0x14, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 50, 20, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_NULL | GUI_PIC,
     NULL,
     NULL,
@@ -1531,7 +1581,7 @@ UnkStruct_77 D_800D6010[5] = {
     0x7F000000,
   },
   {
-    { { NULL }, NULL, 0xC8, 0x106, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
+    { { NULL }, NULL, 200, 262, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
     GUI_CENTX | GUI_NULL | GUI_PIC,
     NULL,
     NULL,
@@ -1547,7 +1597,11 @@ UnkStruct_77 D_800D6010[5] = {
     0x7F000000,
   },
 };
-u32 D_800D6128[4] = { 3, 4, 0, 0 };
+
+u32 D_800D6128[4] = {
+  IMG_MAIN_BACKGROUND, IMG_MAIN_BACKGROUND_PAL,
+  0, 0
+};
 UnkStruct_77 D_800D6138[2] = {
   {
     { { NULL }, NULL, 0, 0, 0xFF, 0xFF, 0xFF, 0xFF, 0 },
@@ -1566,7 +1620,10 @@ UnkStruct_77 D_800D6138[2] = {
     0x7F000000,
   },
 };
-u32 D_800D61A8[2] = { 0, 0 };
+
+u32 D_800D61A8[2] = {
+  0, 0
+};
 UnkStruct_77 D_800D61B0[1] = {
   {
     { { ":" }, NULL, 1, 0, 0, 0, 0, 0, 0 },
