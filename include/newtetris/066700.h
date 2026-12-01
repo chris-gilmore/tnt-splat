@@ -55,12 +55,12 @@ typedef struct {
 } GUI_Toggle; // 0x10 bytes
 
 typedef struct {
-  /* 0x0  */ u32            id;
+  /* 0x0  */ u32            img_id;
   /* 0x4  */ u8             unk4;  // name idx
   /* 0x5  */ s8             unk5;  // char idx
   /* 0x8  */ TextList      *textList;
-  /* 0xC  */ s32            unkC;
-  /* 0x10 */ s32            unk10;
+  /* 0xC  */ s32            x;
+  /* 0x10 */ s32            y;
   /* 0x14 */ UnkStruct_80   unk14;
   /* 0x38 */ UnkStruct_80   unk38;
   /* 0x5C */ u8             unk5C;
